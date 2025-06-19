@@ -124,6 +124,21 @@ export default function WealthSenseAd() {
           </div>
         </div>
 
+        {/* Embedded YouTube Video */}
+        <div className="flex justify-center my-12">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/7gtnNfgsaVU?si=zMND9EAnVgU0igwC"
+            title="YouTube video player"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            className="rounded-xl shadow-lg w-full max-w-2xl"
+          ></iframe>
+        </div>
+
         {/* Dashboard Mockups */}
         <div
           id="dashboards"
